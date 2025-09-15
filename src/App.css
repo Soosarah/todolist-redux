@@ -1,0 +1,58 @@
+h1{
+  color:red;
+  text-align: center;
+}
+
+.todo{
+  display: flex;
+  width: 100vw;
+  align-items: center;
+ flex-direction: column;
+
+}
+.filter{
+  display: flex;
+  width: 100vw;
+  justify-content: center;
+  gap:20px;
+}
+#done{
+  background-color: greenyellow;
+  
+}
+#undone{
+  background-color: brown;
+  
+}
+#all{
+  background-color: bisque;
+   
+}
+.filter button{
+  border-radius: 10px;
+  width:100px;
+  height:30px;
+
+}
+#add{
+    border-radius: 10px;
+  width:100px;
+  height:30px;
+  margin-left: 10px;
+}
+.addtask{
+display: flex;
+  width: 100vw;
+  justify-content: center;
+  margin-bottom: 20px;
+  
+}
+#tasks{
+  text-align: center;
+}
+.editdone{
+  border-radius: 10px;
+  width:100px;
+  height:30px;
+  margin-left: 10px;
+}
